@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.lnk
+.DS_Store
+
+# local assistant files
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.impeccable/
+.taste-skill/
